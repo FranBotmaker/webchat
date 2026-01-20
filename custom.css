@@ -1,24 +1,23 @@
+
+
 :root {
   /*********************************************************
    * VARIABLES GENERALES DE MARCA Y TEXTO
    *********************************************************/
 
-  --main-color: #ff8300;              /* Color principal del chat (botones, acentos, header, etc.) */
-  --title-size: 22px;                 /* Tamaño del título en el header */
-  --main-font-size: 18px;             /* Tamaño base del texto */
-  --fullscreen: "false";              /* Define si el chat inicia en pantalla completa */
-  --title: "Tessa";                   /* Nombre que aparece en el header */
-  --placeholder: 'por ejemplo, podés preguntarme "cómo renovar mi licencia"...';
+  --main-color: #ff8300; /* Color principal del chat (botones, acentos, header, etc.) */
+  --title-size: 22px; /* Tamaño del título en el header */
+  --main-font-size: 18px; /* Tamaño base del texto */
 
   /*********************************************************
    * BOTONES Y CONTROLES DEL INPUT
    *********************************************************/
 
-  --bm-emoji-display: inline;         /* Mostrar/ocultar emoji */
-  --bm-mic-display: inline;           /* Mostrar/ocultar micrófono */
-  --bm-file-upload-display: inline;   /* Mostrar/ocultar adjuntos */
-  --bm-camera-display: none;          /* Cámara deshabilitada */
-  --bm-video-display: none;           /* Video deshabilitado */
+  --bm-emoji-display: inline; /* Mostrar/ocultar emoji */
+  --bm-mic-display: inline; /* Mostrar/ocultar micrófono */
+  --bm-file-upload-display: inline; /* Mostrar/ocultar adjuntos */
+  --bm-camera-display: none; /* Cámara deshabilitada */
+  --bm-video-display: none; /* Video deshabilitado */
 
   --main-bm-user-input-font: "Mulish", sans-serif;
   --main-bm-container-font: var(--main-bm-user-input-font);
@@ -61,7 +60,7 @@
   --main-bm-header-text-color: #fff;
   --main-bm-header-background-color: var(--main-color);
   --main-bm-header-font-size: var(--title-size);
-  --main-bm-header-text: var(--title);
+  --main-bm-header-text: "Webchat de ciberseguridad";
 
   /* Flecha derecha del header */
   --main-bm-header-right: url("data:image/svg+xml,...");
@@ -77,22 +76,22 @@
   --bm-wc-config-fullscreen: var(--fullscreen);
   --bm-wc-config-stretch: "true";
   --bm-wc-config-footer-always-open: "true";
-  --bm-wc-config-header-button-visible: 'false';
-  --bm-wc-config-chatStartsMinimized: 'false';
+  --bm-wc-config-header-button-visible: "false";
+  --bm-wc-config-chatStartsMinimized: "false";
 
   /* Dimensiones del chat */
-  --bm-wc-config-main-height: '100%';
-  --bm-wc-config-main-max-height: '100%';
-  --bm-wc-config-main-width: '100vw';
+  --bm-wc-config-main-height: "100%";
+  --bm-wc-config-main-max-height: "100%";
+  --bm-wc-config-main-width: "100vw";
 
   /* Tamaño del área de botones */
-  --bm-wc-config-main-button-frame-width: '330px';
-  --bm-wc-config-main-button-frame-height: '110px';
-  --bm-wc-config-main-button-frame-height-maximized: '100%';
+  --bm-wc-config-main-button-frame-width: "330px";
+  --bm-wc-config-main-button-frame-height: "110px";
+  --bm-wc-config-main-button-frame-height-maximized: "100%";
 
   /* Input */
-  --bm-wc-config-input-max-length: '240';
-  --bm-wc-config-input-placeholder: var(--placeholder);
+  --bm-wc-config-input-max-length: "240";
+  --bm-wc-config-input-placeholder: "Escribe aquí tu mensaje...";
 
   /*********************************************************
    * COLORES Y ESTILO DE MENSAJES
@@ -154,6 +153,12 @@
  * ESTILOS VISUALES CLAVE (CLASES CSS)
  *********************************************************/
 
+/* Botones rápidos de mensaje con fondo naranja: texto blanco */
+.bm-webchat-rule-message-button-message-buttons-list
+  .bm-webchat-rule-message-button-message-buttons-list-item {
+  color: #fff !important;
+}
+
 p {
   margin: 0;
 }
@@ -210,8 +215,16 @@ p {
 }
 
 /*********************************************************
+
+/*********************************************************
  * PILLS (BOTONES RÁPIDOS)
  *********************************************************/
+
+/* Botones rápidos de mensaje con fondo naranja: texto blanco */
+.bm-webchat-rule-message-button-message-buttons-list
+  .bm-webchat-rule-message-button-message-buttons-list-item {
+  color: #fff !important;
+}
 
 .bm-webchat-rule-pills-vertical,
 .bm-webchat-rule-message-button-message-buttons-list {

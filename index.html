@@ -4,14 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Botmaker Webchat Demo</title>
+    <title>Webchat Demo</title>
 
     <!-- Librería oficial del Webchat de Botmaker -->
     <script src="https://c.botmaker.com/webchat3/0.0.36/botmaker_webchat.js"></script>
 </head>
 
 <body>
-    <h1>Botmaker Webchat Demo</h1>
+    <h1>Webchat Demo</h1>
 
     <!-- 
       <botmaker-webchat> es el componente personalizado que inserta el chat.
@@ -22,8 +22,8 @@
       - Identifica el Webchat específico dentro de Botmaker.
       - Este valor se obtiene desde la URL del panel de Botmaker cuando seleccionás tu webchat.
       - Ejemplo:
-        https://go.botmaker.com/#/integrations/channels/webchat/W8UFGYL44D
-        → En ese caso, "W8UFGYL44D" sería el web-id.
+        https://go.botmaker.com/#/integrations/channels/webchat/WEVC6IMU6X
+        → En ese caso, "WEVC6IMU6X" sería el web-id.
 
       business-id:
       - Identifica tu negocio o bot dentro de Botmaker.
@@ -33,21 +33,42 @@
       - Ruta al archivo CSS personalizado donde definís los estilos del chat.
     -->
 
-    <botmaker-webchat
+    <div id="webchat-container" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: 9999; display: none; background: #fff; border-radius: 0; box-shadow: none; overflow: hidden;">
+      <button id="minimize-webchat" style="display: none; position: absolute; top: 10px; right: 10px; z-index: 10001; background: #fff; border: none; border-radius: 50%; width: 32px; height: 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.12); cursor: pointer; font-size: 20px;">&minus;</button>
+      <botmaker-webchat
         web-id="WEVC6IMU6X"
         business-id="chatbottxciberseguridad"
         css-path="./custom.css"
-        style="
-            display: fixed;
-            height: 100%;
-            width: 100%;
-            position: absolute;
-            top: 0; left: 0;
-            margin: 0;
-            overflow: hidden;
-        "
-    />
+        style="height: 100%; width: 100%; position: absolute; top: 0; left: 0; margin: 0; overflow: hidden; border-radius: 0;"
+      ></botmaker-webchat>
+    </div>
+    <button id="launcher-webchat" style="position: fixed; bottom: 30px; right: 30px; z-index: 9998; background: #fff; border: none; border-radius: 50%; width: 70px; height: 70px; box-shadow: 0 4px 24px rgba(0,0,0,0.18); cursor: pointer; display: flex; align-items: center; justify-content: center;">
+      <img src="https://cdn-icons-png.flaticon.com/512/1384/1384031.png" alt="Abrir chat" style="width: 48px; height: 48px;">
+    </button>
         
 </body>
 
+<script>
+  const webchatContainer = document.getElementById('webchat-container');
+  const launcherBtn = document.getElementById('launcher-webchat');
+  const minimizeBtn = document.getElementById('minimize-webchat');
+
+  function showWebchat() {
+    webchatContainer.style.display = 'block';
+    launcherBtn.style.display = 'none';
+    minimizeBtn.style.display = 'block';
+  }
+
+  function hideWebchat() {
+    webchatContainer.style.display = 'none';
+    launcherBtn.style.display = 'flex';
+    minimizeBtn.style.display = 'none';
+  }
+
+  launcherBtn.addEventListener('click', showWebchat);
+  minimizeBtn.addEventListener('click', hideWebchat);
+
+  // Inicialmente mostrar solo el launcher
+  hideWebchat();
+</script>
 </html>
