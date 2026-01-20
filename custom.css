@@ -1,0 +1,278 @@
+:root {
+  /*********************************************************
+   * VARIABLES GENERALES DE MARCA Y TEXTO
+   *********************************************************/
+
+  --main-color: #ff8300;              /* Color principal del chat (botones, acentos, header, etc.) */
+  --title-size: 22px;                 /* Tamaño del título en el header */
+  --main-font-size: 18px;             /* Tamaño base del texto */
+  --fullscreen: "false";              /* Define si el chat inicia en pantalla completa */
+  --title: "Tessa";                   /* Nombre que aparece en el header */
+  --placeholder: 'por ejemplo, podés preguntarme "cómo renovar mi licencia"...';
+
+  /*********************************************************
+   * BOTONES Y CONTROLES DEL INPUT
+   *********************************************************/
+
+  --bm-emoji-display: inline;         /* Mostrar/ocultar emoji */
+  --bm-mic-display: inline;           /* Mostrar/ocultar micrófono */
+  --bm-file-upload-display: inline;   /* Mostrar/ocultar adjuntos */
+  --bm-camera-display: none;          /* Cámara deshabilitada */
+  --bm-video-display: none;           /* Video deshabilitado */
+
+  --main-bm-user-input-font: "Mulish", sans-serif;
+  --main-bm-container-font: var(--main-bm-user-input-font);
+
+  /*********************************************************
+   * LAUNCHER (BOTÓN FLOTANTE DEL CHAT)
+   *********************************************************/
+
+  --main-bm-launcher-img-height: 90px;
+  --main-bm-launcher-img-width: var(--main-bm-launcher-img-height);
+
+  /* Imagen normal del launcher */
+  --main-bm-launcher-img: url("data:image/svg+xml,...");
+
+  /* Imagen cuando el usuario pasa el mouse */
+  --main-bm-launcher-img-hover: url("data:image/svg+xml,...");
+
+  /* Animación que se muestra después de cierto tiempo */
+  --main-bm-launcher-animation: var(--main-bm-launcher-img-hover);
+  --main-bm-launcher-animation-delay: 2s;
+
+  /* Ícono de cerrar cuando el chat está abierto */
+  --main-bm-launcher-close: url("data:image/svg+xml,...");
+  --main-bm-launcher-close-hover: url("data:image/svg+xml,...");
+
+  --main-bm-launcher-close-height: 60px;
+  --main-bm-launcher-close-width: var(--main-bm-launcher-close-height);
+
+  /* Mensaje flotante tipo "¿Cómo podemos ayudarte?" */
+  --main-bm-launcher-msg: url("data:image/svg+xml,...");
+  --main-bm-launcher-msg-height: 70px;
+  --main-bm-launcher-msg-width: 210px;
+  --main-bm-launcher-msg-display: inline;
+
+  /*********************************************************
+   * HEADER DEL CHAT (parte superior)
+   *********************************************************/
+
+  --main-bm-header-logo-height: 40px;
+  --main-bm-header-text-color: #fff;
+  --main-bm-header-background-color: var(--main-color);
+  --main-bm-header-font-size: var(--title-size);
+  --main-bm-header-text: var(--title);
+
+  /* Flecha derecha del header */
+  --main-bm-header-right: url("data:image/svg+xml,...");
+  --main-bm-header-right-display: inline;
+
+  /*********************************************************
+   * CONFIGURACIONES DE COMPORTAMIENTO DEL CHAT
+   *********************************************************/
+
+  --bm-hamburger-menu: "true";
+  --bm-wc-config-vertical-pills: "true";
+  --bm-wc-config-show-operator-avatar: "true";
+  --bm-wc-config-fullscreen: var(--fullscreen);
+  --bm-wc-config-stretch: "true";
+  --bm-wc-config-footer-always-open: "true";
+  --bm-wc-config-header-button-visible: 'false';
+  --bm-wc-config-chatStartsMinimized: 'false';
+
+  /* Dimensiones del chat */
+  --bm-wc-config-main-height: '100%';
+  --bm-wc-config-main-max-height: '100%';
+  --bm-wc-config-main-width: '100vw';
+
+  /* Tamaño del área de botones */
+  --bm-wc-config-main-button-frame-width: '330px';
+  --bm-wc-config-main-button-frame-height: '110px';
+  --bm-wc-config-main-button-frame-height-maximized: '100%';
+
+  /* Input */
+  --bm-wc-config-input-max-length: '240';
+  --bm-wc-config-input-placeholder: var(--placeholder);
+
+  /*********************************************************
+   * COLORES Y ESTILO DE MENSAJES
+   *********************************************************/
+
+  --main-bm-footer-border-color: var(--main-color);
+  --main-bm-entries-background-color: #ffffff;
+
+  /* Mensajes del bot */
+  --main-bm-bot-text-color: #000000;
+  --main-bm-bot-color: #f2f4f8;
+  --main-bm-bot-chat-avatar: var(--main-bm-header-logo-img);
+  --main-bm-bot-chat-avatar-height: 20px;
+
+  /* Botones rápidos */
+  --main-bm-buttons-color: var(--main-color);
+  --main-bm-buttons-background-color: var(--main-color);
+
+  --main-bm-font-size: var(--main-font-size);
+
+  /* Flechas de navegación de pills */
+  --main-bm-pills-arrows-color: url("data:image/svg+xml,...");
+
+  /*********************************************************
+   * GRABACIÓN DE AUDIO
+   *********************************************************/
+
+  --recording-main-color: #002733;
+  --recording-background-color: var(--main-bm-entries-background-color);
+  --recording-active-main-color: var(--main-bm-footer-border-color);
+  --recording-active-background-color: var(--main-bm-entries-background-color);
+
+  --bm-bottom-arrow-background: url("data:image/svg+xml,...");
+  --bm-wc-recording-text: "Grabando..";
+
+  /*********************************************************
+   * BOTÓN DE ENVIAR
+   *********************************************************/
+
+  --send-icon: "send";
+  --send-show: "always";
+
+  /*********************************************************
+   * INDICADOR DE MENSAJES NUEVOS
+   *********************************************************/
+
+  --main-bm-new-msg-color: #c60c3e;
+  --main-bm-new-msg-display: inline;
+
+  /*********************************************************
+   * TEXTAREA (INPUT DE TEXTO)
+   *********************************************************/
+
+  --main-bm-textarea-font-size: var(--main-bm-font-size);
+  --main-bm-textarea-text-color: rgba(0, 0, 0, 0.9);
+}
+
+/*********************************************************
+ * ESTILOS VISUALES CLAVE (CLASES CSS)
+ *********************************************************/
+
+p {
+  margin: 0;
+}
+
+/* Contenedor principal en fullscreen */
+.bm-wc-fullscreen-responsive-container {
+  max-width: unset;
+}
+
+/* Footer del chat */
+.wc-footer {
+  border: none;
+  padding: 16px 16px 24px 16px;
+}
+
+/* Botón de micrófono */
+.wc-input-mic {
+  background-color: white;
+  color: var(--main-color);
+  height: 32px;
+  width: 32px;
+  font-size: 20px;
+}
+
+/* Botón de adjuntos */
+.wc-input-media {
+  color: var(--main-bm-buttons-background-color);
+  background-color: #f3fcfb;
+  width: 48px;
+  height: 48px;
+  border-radius: 24px;
+  font-size: 20px;
+}
+
+/* Input activo */
+.wc-textarea:focus-within {
+  background-color: #f3f6f9;
+  box-shadow: 0 0 0 0.25rem var(--main-color);
+}
+
+/* Botón enviar */
+.wc-input-send {
+  width: 32px;
+  height: 32px;
+  border-radius: 24px;
+  background: #002733;
+  color: white;
+}
+
+/* Estado deshabilitado */
+.wc-input-send:disabled {
+  filter: grayscale(100%);
+  opacity: 0.4;
+}
+
+/*********************************************************
+ * PILLS (BOTONES RÁPIDOS)
+ *********************************************************/
+
+.bm-webchat-rule-pills-vertical,
+.bm-webchat-rule-message-button-message-buttons-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Estilo base de las pills */
+.bm-webchat-rule-pills-pill {
+  background-color: white;
+  color: var(--main-color);
+  border: 2px var(--main-color) solid;
+  border-radius: 24px;
+  height: 44px;
+}
+
+/* Hover de las pills */
+.bm-webchat-rule-pills-pill:hover {
+  background-color: var(--main-color);
+  color: #002733;
+}
+
+/*********************************************************
+ * MENSAJES (BURBUJAS)
+ *********************************************************/
+
+.bm-webchat-text-entry-right {
+  padding: 8px;
+  border-radius: 16px 16px 0 16px;
+  background-color: var(--main-color);
+  color: white;
+}
+
+/* Mensajes con imagen */
+.bm-webchat-rule-image-entry {
+  width: 80%;
+  background: #ecf0f9;
+  padding: 8px;
+  border-radius: 16px;
+}
+
+/*********************************************************
+ * RESPONSIVE POR CONTAINER QUERY
+ *********************************************************/
+
+#wc-chat {
+  container-type: size;
+  container-name: chat;
+}
+
+/* Cuando el chat mide más de 600px de ancho */
+@container chat (min-width: 600px) {
+  .bm-webchat-rule-pills-vertical,
+  .bm-webchat-rule-message-button-message-buttons-list {
+    flex-direction: row !important;
+  }
+
+  .bm-wc-fullscreen-responsive-container {
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}

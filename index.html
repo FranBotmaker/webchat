@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Botmaker Webchat Demo</title>
+
+    <!-- Librería oficial del Webchat de Botmaker -->
+    <script src="https://c.botmaker.com/webchat3/0.0.36/botmaker_webchat.js"></script>
+</head>
+
+<body>
+    <h1>Botmaker Webchat Demo</h1>
+
+    <!-- 
+      <botmaker-webchat> es el componente personalizado que inserta el chat.
+
+      Atributos importantes:
+
+      web-id:
+      - Identifica el Webchat específico dentro de Botmaker.
+      - Este valor se obtiene desde la URL del panel de Botmaker cuando seleccionás tu webchat.
+      - Ejemplo:
+        https://go.botmaker.com/#/integrations/channels/webchat/W8UFGYL44D
+        → En ese caso, "W8UFGYL44D" sería el web-id.
+
+      business-id:
+      - Identifica tu negocio o bot dentro de Botmaker.
+      - Normalmente es el nombre de tu proyecto o empresa (en este caso "tessa").
+
+      css-path:
+      - Ruta al archivo CSS personalizado donde definís los estilos del chat.
+    -->
+
+    <botmaker-webchat
+        web-id="W8UFGYL44D"
+        business-id="tessa"
+        css-path="./custom.css"
+        style="
+            display: fixed;
+            height: 100%;
+            width: 100%;
+            position: absolute;
+            top: 0; left: 0;
+            margin: 0;
+            overflow: hidden;
+        "
+    />
+        
+</body>
+
+</html>
